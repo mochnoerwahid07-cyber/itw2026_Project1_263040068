@@ -14,7 +14,7 @@ body {
 
 #home .content {
   text-align: ;
-  margin: 20px;
+  margin: 10px;
   margin-top: 100px;
   color: white;
 }
@@ -55,15 +55,13 @@ body {
 }
 
 #about {
-  margin: 10px;
-  border-radius: 20px;
   margin-top: 200px;
   color: white;
+  margin: 10px;
 }
 
 #about .container {
   text-align: center;
-  margin: 20px;
   padding-top: 20px;
   padding-bottom: 20px;
 }
@@ -74,16 +72,36 @@ body {
 
 
 #about .container .tentang {
-  padding: 30px;
+  padding: 5px;
   text-align: justify;
+  padding: 15px;
+  margin-bottom: 20px;
 }
 
 #about .container .backcard {
+  padding: 20px ;
   background-color: white;
-  margin: 10px;
   border-radius: 20px;
   color: black;
 }
+
+#about .container .backcard .school {
+  display: flex;
+  flex-direction: column;
+}
+
+#about .container .backcard .school .sd, .smp, .sma, .kuliah {
+  background-color: black;
+  height: 200px;
+  width: 200px;
+  margin: 15px 0;
+  color: white ;
+}
+
+#about .container .backcard .school .sd, .sma {
+  align-self: end;
+}
+
 
 #skill {
   background-color: white;
