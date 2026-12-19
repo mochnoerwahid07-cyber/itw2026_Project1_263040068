@@ -5,43 +5,115 @@
 }
 
 body {
-  background-color: #FFD700;
+  background-color: gray;
+}
+
+#home {
+  margin: 10px;
 }
 
 #home .content {
-  text-align: center;
+  text-align: ;
   margin: 20px;
   margin-top: 100px;
+  color: white;
 }
 
+#home .content .pembuka {
+  font-size: 100%;
+  letter-spacing: 5px;
+  text-align: center;
+}
+
+#home .content .nama {
+  margin-top: 15px;
+  font-size: 39px;
+  font-weight: 1000;
+}
+
+#home .content .profil_singkat {
+  margin-top: 10px;
+  font-weight: 800;
+  font-size: 18px;
+
+}
+
+#home .content .motivasi {
+  margin-top: 10px;
+  font-size: 13px;
+  text-align: center;
+  letter-spacing: 5px;
+  color: #000;
+}
+
+
 #home .content .pp {
-  width: 200px;
+  width: 180px;
   margin: 20px;
-  align-items: center;
+  display: block;
+  margin: 20px auto;
+}
+
+#about {
+  margin: 10px;
+  border-radius: 20px;
+  margin-top: 200px;
+  color: white;
 }
 
 #about .container {
   text-align: center;
   margin: 20px;
-
+  padding-top: 20px;
+  padding-bottom: 20px;
 }
+
+#about .container .judul {
+  margin-top: 20px;
+}
+
 
 #about .container .tentang {
   padding: 30px;
+  text-align: justify;
+}
+
+#about .container .backcard {
+  background-color: white;
+  margin: 10px;
+  border-radius: 20px;
+  color: black;
+}
+
+#skill {
+  background-color: white;
+  margin: 10px;
+  border-radius: 20px;
 }
 
 
 #skill .apalah {
   text-align: center;
   margin: 20px;
+}
 
+#project {
+  background-color: white;
+  margin: 10px;
+  border-radius: 20px;
 }
 
 #project .projek {
   text-align: center;
   margin: 20px;
-
 }
+
+#kontak {
+  background-color: white;
+  margin: 10px;
+  border-radius: 20px;
+}
+
 
 #kontak .hemm {
   text-align: center;
