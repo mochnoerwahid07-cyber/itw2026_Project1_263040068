@@ -6,6 +6,7 @@
 
 body {
   background-color: gray;
+  height: auto;
 }
 
 #home {
@@ -116,6 +117,13 @@ body {
   align-self: end;
 }
 
+.tanda3 {
+  margin: 30px 0;
+  font-size: 10px;
+  text-align: center;
+  color: white;
+
+}
 
 #skill {
   margin: 10px;
@@ -171,15 +179,49 @@ body {
   width: 300px;
 }
 
-#project {
-  background-color: white;
-  margin: 10px;
-  border-radius: 20px;
+.tanda4 {
+  margin: 30px 0;
+  font-size: 10px;
+  text-align: center;
+  color: white;
+
 }
 
-#project .projek {
+#project .proyekard{
+background-color: white;
+margin: 10px;
+border-radius: 20px;
+align-items: center;
+}
+
+#project .proyekard .proyek {
+margin-top: 40px;
+text-align: center;
+}
+
+
+#project .proyekard .projek {
   text-align: center;
   margin: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+#project .proyekard .projek .projecard{
+  width: 300px;
+  height: 400px;
+  background-color: lightblue;
+  margin: 30px 0;
+}
+
+.tanda5 {
+  margin: 30px 0;
+  font-size: 10px;
+  text-align: center;
+  color: white;
+
 }
 
 #kontak {
@@ -189,10 +231,11 @@ body {
 }
 
 
-#kontak .hemm {
+#kontak .kontakcard{
   text-align: center;
   margin: 20px;
   margin-bottom: 100px;
+  padding: 20px 0;
 }
 
 .navigasi {
