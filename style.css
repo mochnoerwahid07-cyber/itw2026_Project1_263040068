@@ -19,6 +19,13 @@ body {
   color: white;
 }
 
+#home .content .tanda1 {
+  margin-bottom: 30px;
+  font-size: 10px;
+  text-align: center;
+}
+
+
 #home .content .pembuka {
   font-size: 100%;
   letter-spacing: 5px;
@@ -35,7 +42,6 @@ body {
   margin-top: 10px;
   font-weight: 800;
   font-size: 18px;
-
 }
 
 #home .content .motivasi {
@@ -66,6 +72,12 @@ body {
   padding-bottom: 20px;
 }
 
+#about .container .tanda2 {
+  margin-bottom: 30px;
+  font-size: 10px;
+  text-align: center;
+}
+
 #about .container .judul {
   margin-top: 20px;
 }
@@ -76,6 +88,8 @@ body {
   text-align: justify;
   padding: 15px;
   margin-bottom: 20px;
+  font-size: 14px;
+  letter-spacing: 1px;
 }
 
 #about .container .backcard {
@@ -104,15 +118,57 @@ body {
 
 
 #skill {
-  background-color: white;
   margin: 10px;
   border-radius: 20px;
+  padding: 30px;
 }
 
 
 #skill .apalah {
-  text-align: center;
-  margin: 20px;
+  margin: 20px 0;
+  color: black ;
+  display: flex;
+  flex-direction: column;
+}
+
+#skill .apalah .keahlian {
+  padding-top: 30px;
+  margin-bottom: 30px;
+}
+
+
+
+#skill .apalah .foto {
+  background-color: black;
+  color: white;
+  height: 300px;
+  width: 300px;
+  margin-bottom: 30px;
+}
+
+#skill .apalah .html {
+  background-color: black;
+  color: white;
+  height: 300px;
+  width: 300px;
+  margin-bottom: 30px;
+
+}
+
+#skill .apalah .CSS {
+  background-color: black;
+  color: white;
+  height: 300px;
+  width: 300px;
+  margin-bottom: 30px;
+
+}
+
+#skill .apalah .taekwondo {
+  background-color: black;
+  color: white;
+  height: 300px;
+  width: 300px;
 }
 
 #project {
