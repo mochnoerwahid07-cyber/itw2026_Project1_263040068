@@ -1,3 +1,79 @@
-#home .content .pp {
-  width: 300px;
+*, html {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
+
+body {
+  background-color: #FFD700;
+}
+
+#home .content {
+  text-align: center;
+  margin: 20px;
+  margin-top: 100px;
+}
+
+#home .content .pp {
+  width: 200px;
+  margin: 20px;
+  align-items: center;
+}
+
+#about .container {
+  text-align: center;
+  margin: 20px;
+
+}
+
+#about .container .tentang {
+  padding: 30px;
+}
+
+
+#skill .apalah {
+  text-align: center;
+  margin: 20px;
+
+}
+
+#project .projek {
+  text-align: center;
+  margin: 20px;
+
+}
+
+#kontak .hemm {
+  text-align: center;
+  margin: 20px;
+  margin-bottom: 100px;
+}
+
+.navigasi {
+  background-color: black;
+  justify-content: space-between;
+  padding: 15px;
+  height: 55px;
+  margin: 0;
+  border-radius: 18px;
+  position: fixed;
+  z-index: 100;
+  position: end;
+  bottom: 15px;
+  right: 15px;
+  left: 15px;
+}
+
+.navigasi ul {
+  display: flex;
+  list-style: none;
+  justify-content: space-between;
+
+}
+
+.navigasi ul li a{
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+}
+
