@@ -221,7 +221,10 @@ text-align: center;
   font-size: 10px;
   text-align: center;
   color: white;
+}
 
+.mari {
+  text-align: center;
 }
 
 #kontak {
@@ -231,12 +234,24 @@ text-align: center;
 }
 
 
-#kontak .kontakcard{
+#kontak .kontakcard {
   text-align: center;
   margin: 20px;
   margin-bottom: 100px;
   padding: 20px 0;
 }
+
+#kontak .kontakcard .email {
+  width: 330px;
+  height: 50px;
+  margin: 20px 0;
+}
+
+#kontak .kontakcard .ig {
+  width: 330px;
+  height: 50px;
+}
+
 
 .navigasi {
   background-color: black;
