@@ -95,9 +95,10 @@ body {
 
 #about .container .backcard {
   padding: 20px ;
-  background-color: white;
+  background-color: darkgrey;
   border-radius: 20px;
   color: black;
+  border: 2px solid white;
 }
 
 #about .container .backcard .school {
@@ -106,16 +107,35 @@ body {
 }
 
 #about .container .backcard .school .sd, .smp, .sma, .kuliah {
-  background-color: black;
+  background-color: #FFFAFA;
   height: 200px;
   width: 200px;
   margin: 15px 0;
-  color: white ;
+  color: gray;
+  border: 2px solid black;
+  border-radius: 25px;
 }
 
 #about .container .backcard .school .sd, .sma {
   align-self: end;
 }
+
+#about .container .backcard .school .sd, .smp, .sma, .kuliah{
+  padding: 5px;
+}
+
+
+#about .container .backcard .school .sd h4, .smp h4, .sma h4 {
+  font-weight: 1000;
+  letter-spacing: 2px;
+}
+
+
+#about .container .backcard .school .sd .IT, .smp .DA, .sma .manis, .kuliah .kampus{
+  width: 160px;
+  margin-top: 5px;
+}
+
 
 .tanda3 {
   margin: 30px 0;
@@ -160,7 +180,6 @@ body {
   height: 300px;
   width: 300px;
   margin-bottom: 30px;
-
 }
 
 #skill .apalah .CSS {
@@ -169,29 +188,22 @@ body {
   height: 300px;
   width: 300px;
   margin-bottom: 30px;
-
 }
 
-#skill .apalah .taekwondo {
-  background-color: black;
-  color: white;
-  height: 300px;
-  width: 300px;
-}
 
 .tanda4 {
   margin: 30px 0;
   font-size: 10px;
   text-align: center;
   color: white;
-
 }
 
 #project .proyekard{
-background-color: white;
+background-color: darkgray;
 margin: 10px;
 border-radius: 20px;
 align-items: center;
+border: 2px solid white;
 }
 
 #project .proyekard .proyek {
