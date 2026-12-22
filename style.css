@@ -52,7 +52,7 @@ body {
   font-size: 13px;
   text-align: center;
   letter-spacing: 5px;
-  color: #000;
+  color: #FAFAFA;
   font-weight: 1000;
 }
 
@@ -100,11 +100,17 @@ body {
 
 #about .container .backcard {
   padding: 20px ;
-  background-color: darkgrey;
+  background-color: rgb(
+  0, 0, 0,   0.3);
   border-radius: 20px;
   color: black;
-  border: 2px solid white;
+  border: 2px solid #252554;
 }
+
+#about .container .backcard .background {
+  color: #FAFAFA;
+}
+
 
 #about .container .backcard .school {
   display: flex;
@@ -112,22 +118,23 @@ body {
 }
 
 #about .container .backcard .school .sd, .smp, .sma, .kuliah {
-  background-color: #FFFAFA;
+  background-color: rgb(255, 255, 255, 0.05);
   height: 200px;
   width: 200px;
   margin: 15px 0;
-  color: gray;
-  border: 2px solid black;
+  color: #FAFAFA;
+  border: 2px solid #7C0A02;
 }
 
 #about .container .backcard .school .sd, .sma {
-  align-self: end;
   border-radius: 25px 0 25px 0;
+  height: auto;
+  align-self: end;
 }
 
 #about .container .backcard .school .smp, .kuliah {
   border-radius: 0 25px 0 25px;
-
+  height: auto;
 }
 
 
@@ -143,8 +150,11 @@ body {
 
 
 #about .container .backcard .school .sd .IT, .smp .DA, .sma .manis, .kuliah .kampus{
-  width: 160px;
+  width: 100%;
   margin-top: 5px;
+  max-width: 150px;
+  height: auto;
+  display: ;
 }
 
 
@@ -175,6 +185,7 @@ body {
 #skill .apalah .keahlian {
   padding-top: 30px;
   margin-bottom: 30px;
+  color: #FAFAFA;
 }
 
 
@@ -187,7 +198,7 @@ body {
   text-align: center;
   margin: 15px 0;
   border-radius: 20px 0 20px 0;
-  border: 2px solid #1F1B1D;
+  border: 2px solid #252554;
 }
 
 #skill .apalah .skill2 h3, .skill3 h3,  .skill1 h3 {
@@ -212,19 +223,30 @@ body {
   color: white;
 }
 
-#project .proyekard{
-background-color: darkgray;
-margin: 10px;
-border-radius: 20px;
-align-items: center;
-border: 2px solid white;
+#project {
+  display: grid;
+  grid-template-columns: repeat (3, 1fr);
+  gap: 20px;
 }
 
+#project .proyekard {
+  background-color: rgb(0, 0, 0,   0.3);
+margin: 10px;
+border-radius: 20px;
+border: 2px solid #252554;
+color: #FAFAFA;
+}
+
+#project .proyekard .proyek {
+  margin-bottom: 30px;
+}
+
+
 #project .proyekard .proyekdes {
-  text-align: justify;
-  margin: 40px;
   letter-spacing: 2px;
-  font-weight: 1000;
+  font-weight: 700;
+  text-align: justify;
+  padding: 20px;
 }
 
 #project .proyekard .proyek {
@@ -244,9 +266,9 @@ font-weight: 1000;
 #project .proyekard .projek .projecard {
   width: 300px;
   height: 400px;
-  background-color: gray;
+  background-color: black, 0.09;
   margin: 30px 0;
-  border: 2px solid #1F1B1D;
+  border: 2px solid #7C0A02;
   overflow: hidden;
 }
 
@@ -266,6 +288,7 @@ font-weight: 1000;
 #project .proyekard .projek .projecard .yohanes .alan .potret {
   width: 100%;
   overflow: hidden;
+  text-align: justify;
 }
 
 #project .proyekard .projek .projecard .yohanes .ss1, .alan .ss2, .potret .bunga {
@@ -283,6 +306,13 @@ font-weight: 1000;
 }
 
 #project .proyekard .projek .projecard p {
+  text-align: justify;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+#project .proyekard .projek .proc3 p, .proc1 p {
+letter-spacing: 1px;
 }
 
 .tanda5 {
@@ -294,36 +324,50 @@ font-weight: 1000;
 
 .mari {
   text-align: center;
+  color: #FAFAFA;
 }
 
 #kontak {
-  background-color: white;
+  background-color: black, 0.05;
   margin: 10px;
   border-radius: 20px 20px 0 20px;
+  border: 2px solid #252554;
+  margin-bottom: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 
 #kontak .kontakcard {
-  text-align: center;
   margin: 20px;
-  margin-bottom: 100px;
   padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
 }
 
+#kontak .kontakcard h2 {
+  color: #FAFAFA;
+}
+
+
 #kontak .kontakcard .email {
-  width: 330px;
   height: 50px;
   margin: 20px 0;
+  max-width: auto;
 }
 
 #kontak .kontakcard .ig {
-  width: 330px;
   height: 50px;
+  max-width: auto;
+  margin: auto 0;
 }
 
 
 .navigasi {
-  background-color: black;
+  background-color: rgb(0, 
+  0, 0);
   justify-content: space-between;
   padding: 15px;
   height: 55px;
@@ -335,18 +379,29 @@ font-weight: 1000;
   bottom: 15px;
   right: 15px;
   left: 15px;
+  border: 2px solid #FF2400;
 }
 
 .navigasi ul {
   display: flex;
   list-style: none;
   justify-content: space-between;
-
 }
 
 .navigasi ul li a{
   text-decoration: none;
-  color: white;
   font-size: 15px;
+  color: #FAFAFA;
 }
 
+.backgroundweb {
+position: fixed;
+inset: 0;
+width: 100%;
+height: 100%;
+object-fit: cover;
+z-index: -2;
+
+filter: blur(12px);
+transform: scale(1.08);
+}
