@@ -35,7 +35,7 @@ Website portofolio ini dibuat menggunakan 2 warna primer, yaitu hitam dan merah,
 - CSS3 (Flexbox, `@media (min-width: 768px)`, `transition`, `transform: scale()`)
 - GitHub & GitHub Pages (kontrol versi dan publikasi)
 
-# 🔴 AI LOG // PORTFOLIO SYSTEM — RA.ONE THEME ⚫
+## 🔴 AI LOG // PORTFOLIO SYSTEM — RA.ONE THEME ⚫
 
 > Catatan transparan mengenai penggunaan bantuan AI selama pengembangan website portofolio `itw2026_Project1_263040068`.
 
