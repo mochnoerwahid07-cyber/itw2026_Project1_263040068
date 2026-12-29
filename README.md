@@ -44,6 +44,7 @@ itw2026_Project1_263040068/
 ├── asset/
 │   └── pic/        # Logo sekolah, ikon skill, avatar, dan gambar proyek
 └── README.md
+```text
 
 # 🔴 AI LOG // PORTFOLIO SYSTEM — RA.ONE THEME ⚫
 
