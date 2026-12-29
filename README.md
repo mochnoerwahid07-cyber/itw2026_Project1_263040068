@@ -1,4 +1,4 @@
-# Moch Noer Wahid - Mahasiswa Baru Teknik Informatika
+# ⚫🔴 Moch Noer Wahid - Mahasiswa Baru Teknik Informatika 🔴⚫
 
 - **Nama:** Moch Noer Wahid
 - **NIM:** 263040068
@@ -6,14 +6,14 @@
 - **Halaman website:** https://mochnoerwahid07-cyber.github.io/itw2026_Project1_263040068/
 
 
-## Deskripsi
+## ⚫ Deskripsi
 
 website ini merupakan tugas dari mata kuliah internet teknologi web di Universitas Pasundan dengan dosen pengampu R. Shandika Galih Almaga, S.T.,M.T. Selain tugas kuliah website ini merupakan portofolio pribadi saya 
 
 Website portofolio ini dibuat menggunakan 2 warna primer, yaitu hitam dan merah, saya terinspirasi dari film fiksi ilmiah, aksi dari India berjudul Ra.one dimana villain utamanya yang bernama Ra.one memiliki kostum hitam dan merah yang serasi
 
 
-## Fitur & Bagian Halaman
+##  🔴 Fitur & Bagian Halaman
 
 - **Home (Hero):** Perkenalan singkat dengan latar bertema merah-gelap.
 - 
@@ -30,7 +30,7 @@ Website portofolio ini dibuat menggunakan 2 warna primer, yaitu hitam dan merah,
 - **Navigasi Tetap (Fixed Bottom Navbar):** Menu navigasi di bagian bawah layar untuk berpindah antarbagian.
 
 
-## Teknologi yang Digunakan
+## ⚫ Teknologi yang Digunakan
 - HTML5 (struktur semantik)
 - CSS3 (Flexbox, `@media (min-width: 768px)`, `transition`, `transform: scale()`)
 - GitHub & GitHub Pages (kontrol versi dan publikasi)
@@ -80,9 +80,15 @@ Website ini **tidak dibuat penuh oleh AI**. Alur kerja yang diterapkan pada seti
 ## 🔴 04. Kontribusi & Verifikasi Mandiri (Non-AI)
 
 - Menentukan identitas visual dan inspirasi tema **hitam–merah dari karakter Ra.One**.
+  
 - Menyiapkan seluruh konten teks profil, riwayat pendidikan, ikon keahlian, deskripsi proyek, avatar, dan dokumentasi foto pribadi.
+  
 - Mengetik ulang, menyesuaikan angka ukuran/jarak/warna, serta menguji sendiri perubahan di Spck Editor, `Prabaca`, dan browser.
+
+  
 - Memverifikasi ulang saran AI secara mandiri (contoh: mengecek logo CSS langsung ke internet untuk memastikan arah angkanya sudah benar).
+
+  
 - Mengelola repositori GitHub, melakukan *commit* bertahap (memenuhi syarat minimal 15 *commit*), dan mempublikasikan halaman ke GitHub Pages.
 
 ---
