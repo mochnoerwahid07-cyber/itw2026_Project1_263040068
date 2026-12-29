@@ -9,7 +9,7 @@
 
 website ini merupakan tugas dari mata kuliah internet teknologi web di Universitas Pasundan dengan dosen pengampu R. Shandika Galih Almaga, S.T.,M.T. Selain tugas kuliah website ini merupakan portofolio pribadi saya 
 
-
+Website portofolio ini dibuat menggunakan 2 warna primer, yaitu hitam dan merah, saya terinspirasi dari film fiksi ilmiah, aksi dari India berjudul Ra.one dimana villain utamanya yang bernama Ra.one memiliki kostum hitam dan merah yang serasi
 
 
 
