@@ -7,4 +7,9 @@
 
 # Deskripsi
 
-website ini merupakan tugas dari mata kuliah internet teknologi web di Universitas Pasundan dengan dosen pengampu R. Shandika Galih Almaga, S.T.,M.T
+website ini merupakan tugas dari mata kuliah internet teknologi web di Universitas Pasundan dengan dosen pengampu R. Shandika Galih Almaga, S.T.,M.T. Selain tugas kuliah website ini merupakan portofolio pribadi saya 
+
+
+
+
+
