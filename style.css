@@ -1,3 +1,10 @@
+:root {
+  --afta: #FFFFFF
+  --befta: #F5FFFA
+  --batc: rgb(255, 0, 0, 0.3);
+
+}
+
 *, html {
   padding: 0;
   margin: 0;
@@ -135,7 +142,18 @@ body {
   margin: 15px 20px;
   color: #FAFAFA;
   border: 2px solid #7C0A02;
+  
+  transition-property: background-color, border;
+  transition: transform 1s ease-out;
 }
+
+#about .container .backcard .school .sekolah:hover,#about .container .backcard .school .sekolah:active {
+  transform: scale(1.05);
+  background-color: rgb(255, 0, 0, 0.3);
+;
+border: 2px solid #FF0800;
+}
+
 
 #about .container .backcard .school .sd, .sma {
   border-radius: 25px 0 25px 0;
@@ -146,12 +164,10 @@ body {
 #about .container .backcard .school .smp, .kuliah {
   border-radius: 0 25px 0 25px;
   height: auto;
-}
-
-
-#about .container .backcard .school .sd, .smp, .sma, .kuliah{
   padding: 5px;
+
 }
+
 
 
 #about .container .backcard .school .sd h4, .smp h4, .sma h4 {
@@ -201,7 +217,7 @@ body {
 }
 
 
-#skill .apalah .skill2, .skill1, .skill3 {
+#skill .apalah .skicar {
   background-color: lightgray;
   color: #1F1B1D;
   height: 250px;
@@ -211,6 +227,16 @@ body {
   margin: 15px 0;
   border-radius: 20px 0 20px 0;
   border: 2px solid #252554;
+  
+  transition-property: background-color, border, border-radius;
+  transition: transform 1s ease-out;
+}
+
+#skill .apalah .skicar:hover {
+  transform: scale(1.05);
+  background-color: #FFFFFF;
+  border: solid 2px #7C0A02;
+  border-radius: 0 20px 0 20px;
 }
 
 #skill .apalah .skill2 h3, .skill3 h3,  .skill1 h3 {
@@ -282,7 +308,17 @@ font-weight: 1000;
   margin: 30px 0;
   border: 2px solid #7C0A02;
   overflow: hidden;
+  
+  transition-property: height, width, background-color, color;
+  transition: all 1s ease-out;
 }
+
+#project .proyekard .projek .projecard:hover {
+  width: 100%+6px;
+  height: 100%+6px;
+  background-color: rgb(255, 0, 0, 0.3);
+  border: 2px solid #FF0800;
+  }
 
 #project .proyekard .projek .proc1 {
     border-radius: 17px 17px 0 17px;
@@ -295,7 +331,6 @@ font-weight: 1000;
 #project .proyekard .projek .proc3 {
     border-radius: 0 17px 17px 17px;
 }
-
 
 #project .proyekard .projek .projecard .yohanes .alan .potret {
   width: 100%;
@@ -311,10 +346,13 @@ font-weight: 1000;
   object-fit: cover;
 }
 
-#project .proyekard .projek .projecard h3 {
+#project .proyekard .projek .projecard .jup {
   margin-top: 15px;
   letter-spacing: 2px;
   font-family: palatino, 'Times New Roman', Times, serif;
+  color: white;
+  
+
 }
 
 #project .proyekard .projek .projecard p {
@@ -374,12 +412,12 @@ letter-spacing: 1px;
   height: 40px;
   margin: 0;
   border-radius: 10px 0 10px 0;
-  color: white;
+  color: #E0E0E0;
   background-color: rgb(255, 255, 255, 0.05);
   cursor: pointer;
   border: 2px solid #7C0A02;
   
-  transition-property: width, height, border, background-color;
+  transition-property: width, height, border, background-color, color;
   transition-duration: 1s;
   transition: all 1s ease-out;
 }
@@ -388,18 +426,17 @@ letter-spacing: 1px;
   width: 100%+3px;
   height: 43px;
   border: 2px solid #FF0800;
-  background-color: rgb(255, 0, 0, 0.3
-  );
+  background-color: rgb(255, 0, 0, 0.3);
+  color: #FFFFFF;
 }
 
 #kontak .kontakcard .email:hover {
   width: 100%+3px;
   height: 43px;
   border: 2px solid #FF0800;
-  background-color: rgb(255, 0, 0, 0.3
-  );
+  background-color: rgb(255, 0, 0, 0.3);
+  color: #FFFFFF;
 }
-
 
 .navigasi {
   background-color: rgb(0, 
@@ -410,7 +447,6 @@ letter-spacing: 1px;
   border-radius: 18px;
   position: fixed;
   z-index: 100;
-  position: end;
   bottom: 15px;
   right: 15px;
   left: 15px;
@@ -432,8 +468,7 @@ letter-spacing: 1px;
   color: #FAFAFA;
   
   transition-property: color font-size;
-  transition: 1s, transform 0.3s ease;
-
+  transition: 1s ease-out;
 }
 
 .navigasi ul li a:hover {
